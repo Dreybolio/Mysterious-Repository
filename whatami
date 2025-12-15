@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRISTMAS 2025</title>
+</head>
+<body>
+    <!-- Your visible content goes here -->
+    <h1>Hello, Alex!</h1>
+    <p>password: </p>
+    <p id="txt">Body Text</p>
+    <script>
+        var num = 30235904.74//332480671329
+        var hex = num.toString(16)
+        document.getElementById("txt").innerHTML = hex2a((Math.round(((((num / 687125) - 512) * 123456) + 332000611429) * 1.00162027) - 140).toString(16))
+        function hex2a(hexx) {
+            var hex = hexx.toString();
+            var str = '';
+            for (var i = 0; i < hex.length; i += 2)
+                str += String.fromCharCode(parseInt(hex.substr(i, 2), 16));
+            return str;
+        }
+    </script>
+</body>
+</html>

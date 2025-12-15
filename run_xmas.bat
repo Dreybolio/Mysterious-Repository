@@ -1,0 +1,2 @@
+bin\xmas.exe
+pause
