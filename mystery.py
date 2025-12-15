@@ -11,10 +11,11 @@ class RepoProtection():
             else:
                 print("Wrong!")
                 exit()
-        print("Good Job! You now have access to the super-well protected repository: ")
+        print("Good Job! You now have access to the super-well protected repository: https://github.com/Dreybolio/Mysterious-Repository")
         
 
     
 
 if __name__ == "__main__":
     prog = RepoProtection()
+    prog.main()
